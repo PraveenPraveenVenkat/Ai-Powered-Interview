@@ -18,7 +18,7 @@ const InterviewAssistant = () => {
             AI-Powered Interview Assistant
           </h1>
           <p className="text-muted-foreground text-lg">
-            Swipe Internship Assignment - Full-Stack React/Node Interview Platform
+            Swipe Internship Assignment 
           </p>
         </div>
 
